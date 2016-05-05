@@ -7,6 +7,8 @@ This application contains articles, poems and paintings.
 * On clicking on the poems button, you land into the poetry section where there is a list of poems available. Click on the poem you want to read.
 * Upon clicking on the paintings button, the app takes you to the paintings page. It contains oil paintings.
 * Login and Register pages have been created.
+* On logging in, you get directed to the myAccount page.
+* You can logout when needed from the myAccount page.
 * Entity framework model and SQL Server database integration has been done
 
 **Technologies used** 
